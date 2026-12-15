@@ -1,0 +1,14 @@
+{
+  "name": "lotline-market-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node --check netlify/server/index.mjs",
+    "start": "node local.mjs"
+  },
+  "dependencies": {
+    "ws": "8.23.1"
+  }
+}

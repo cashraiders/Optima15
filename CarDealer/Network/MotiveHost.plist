@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+    <key>SocketURL</key>
+    <string>wss://car.cardealersimulatorgame.com/api/market</string>
+</dict>
+</plist>

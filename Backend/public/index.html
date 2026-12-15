@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lotline · Market desk</title>
+  <style>
+    :root{font:17px/1.55 ui-sans-serif,system-ui,sans-serif;color:#202224;background:#fff}
+    main{max-width:38rem;margin:10vh auto;padding:1.5rem}
+    header{border-bottom:3px solid #e94d1a;padding-bottom:.85rem;font-weight:900;letter-spacing:.08em}
+    h1{font-size:clamp(2rem,7vw,3.8rem);letter-spacing:-.06em;line-height:1.05;margin-bottom:1.25rem}
+    p{color:#49505a}dl{display:grid;grid-template-columns:1fr auto;font-variant-numeric:tabular-nums}
+    dt,dd{margin:0;border-bottom:1px solid #e1e2e4;padding:.6rem 0}dd{font-weight:700}
+    a{color:#a7350d;text-decoration-thickness:2px;text-underline-offset:3px}
+  </style>
+</head>
+<body>
+  <main>
+    <header>LOTLINE</header>
+    <h1>Market desk</h1>
+    <p id="status" role="status">Connecting to the market feed…</p>
+    <dl><dt>Budget demand</dt><dd id="budget">—</dd><dt>Sports demand</dt><dd id="sport">—</dd><dt>Collector demand</dt><dd id="collector">—</dd></dl>
+    <p>Each market edition adjusts the prices buyers offer across the three segments.</p>
+    <a id="settings" hidden download="MotiveHost.plist">Download iPhone build configuration</a>
+  </main>
+  <script src="desk.js"></script>
+</body>
+</html>
